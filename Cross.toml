@@ -1,0 +1,4 @@
+[target.x86_64-pc-windows-gnu]
+# The `latest` image ships mingw-w64 7.3, which lacks `libsynchronization.a`
+# required by current Rust std. The `edge` image ships mingw-w64 13.
+image = "ghcr.io/cross-rs/x86_64-pc-windows-gnu:edge"
